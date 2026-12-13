@@ -1,0 +1,12 @@
+[package]
+name = "property-queue-worker"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "property-queue-worker"
+path = "src/main.rs"
+
+[lib]
+path = "src/queue_worker.rs"
+
